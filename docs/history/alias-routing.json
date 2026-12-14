@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "repository": "Bowc92/Adapt2us-aoc",
+  "productId": "aoc",
+  "scope": "historical-routing-only; preserve existing source and architecture",
+  "primaryRecords": [
+    {
+      "id": "P016",
+      "name": "AOC",
+      "aliasesVerbatim": "Agent Operation Command Center, Agent Operations Center",
+      "role": "primary-owner",
+      "resolution": "routed"
+    },
+    {
+      "id": "P017",
+      "name": "Engineering Control Center",
+      "aliasesVerbatim": "adap2us Engineering, Engineering Control App",
+      "role": "primary-owner",
+      "resolution": "routed"
+    },
+    {
+      "id": "P018",
+      "name": "Goose and bridge integrations",
+      "aliasesVerbatim": "GooseConcordBridge, ChatGPT-GitHub queue, Goose/OpenCode",
+      "role": "primary-owner",
+      "resolution": "routed"
+    }
+  ],
+  "relatedRecords": [
+    {
+      "id": "P008",
+      "name": "Universal Capability Index",
+      "role": "reference-only"
+    }
+  ],
+  "aliasGroups": [
+    {
+      "aliases": [
+        "NeuroCore",
+        "Neural Core",
+        "EIL",
+        "Essential Intelligence Layer",
+        "Central Intelligence Core",
+        "Universal Capability Index"
+      ],
+      "role": "integration-reference",
+      "note": "shared contracts and executive runtime; distinct responsibilities"
+    },
+    {
+      "aliases": [
+        "The Unbreakable",
+        "Motor Cortex",
+        "Autonomic Cortex"
+      ],
+      "role": "integration-reference",
+      "note": "historical recovery architecture, no separate repo"
+    },
+    {
+      "aliases": [
+        "Super AI",
+        "Forge AI",
+        "Forge Nano",
+        "Forge Standard",
+        "Forge Pro",
+        "Forge Workstation",
+        "Model Mesh"
+      ],
+      "role": "integration-reference",
+      "note": "Forge AI spans independent components; tiers are targets"
+    },
+    {
+      "aliases": [
+        "Forge Bootstrap Builder",
+        "Bootstrap Builder",
+        "Autonomous Software Factory"
+      ],
+      "role": "integration-reference",
+      "note": "engineering workbench lineage, not a new commercial product"
+    },
+    {
+      "aliases": [
+        "OmniVal",
+        "OmniView",
+        "ACAOS",
+        "Adaptive Cognitive Asset Operating System",
+        "OmniVAL-OS",
+        "OmniVAL BuildKit",
+        "VELA Project Lab v0.1",
+        "VELA Forge"
+      ],
+      "role": "integration-reference",
+      "note": "owner confirmed OmniVal is VELA; module boundaries unverified"
+    },
+    {
+      "aliases": [
+        "Goose Engineering",
+        "Goose Engineering Relay",
+        "GooseConcordBridge",
+        "Engineering Control Center",
+        "Engineering Control App",
+        "Agent Operation Command Center",
+        "Agent Operations Center",
+        "Agent Bridge"
+      ],
+      "role": "current-destination-or-custody",
+      "note": "optional engineering adapters, not a mandatory dependency"
+    }
+  ],
+  "architecture": {
+    "path": "docs/history/CONSOLIDATED_ARCHITECTURE.md",
+    "baselineBlobSha": "5047f773b7ed6461989901509a0911e8928cd7a7"
+  },
+  "rule": "Historical names are discovery keys, not separate products or proof of migrated code. Keep original branches, source, licenses and existing behavior. Do not change runtime or publish private archives based on this index."
+}
