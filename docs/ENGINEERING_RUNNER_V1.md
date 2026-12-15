@@ -1,0 +1,3 @@
+# Engineering runner v1 adapter
+
+The operator-local EngineeringClient can submit an approved engineering task, inspect its status/evaluation, read health, and record a digest-keyed observation in the existing Operations ledger. Caller must verify scope and identity; this is not remote authentication. Supply the key from private operator configuration. Requires the local service on 127.0.0.1:8766. No automatic retries, production authority, or background execution. Tested in a local Python/Node HTTP round-trip against the Engineering Factory with a fixture model; live product UI and cloud deployment not tested.
