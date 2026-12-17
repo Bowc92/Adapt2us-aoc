@@ -1,13 +1,15 @@
 """Local agent operations event ledger; no process execution."""
 import sqlite3
+from .recorder import Recorder
 from contextlib import closing
 
-class Operations:
+class Operations(Recorder):
     def __init__(self,path):
         self.path=path
         with closing(sqlite3.connect(path)) as db,db:
             db.execute("CREATE TABLE IF NOT EXISTS tasks(scope TEXT,id TEXT,goal TEXT,mode TEXT,state TEXT,PRIMARY KEY(scope,id))")
             db.execute("CREATE TABLE IF NOT EXISTS events(scope TEXT,task TEXT,id TEXT,kind TEXT,reference TEXT,PRIMARY KEY(scope,task,id))")
+        super().__init__(path)
     def create(self,scope,id,goal,mode="observe"):
         if mode not in ("observe","coordinate","execute") or not all(isinstance(x,str) and x.strip() for x in (scope,id,goal)):
             raise ValueError("Invalid task")
